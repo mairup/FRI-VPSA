@@ -40,3 +40,6 @@ go.work.sum
 
 # agent skill definitions (built-in system skills, vendored locally)
 skills/
+
+# lokalna baza znanja (posnetek ucilnice + zbirka nalog) - ostane nevezana na git
+knowledge-base/

@@ -15,7 +15,7 @@ var wg sync.WaitGroup
 func main() {
 	results := make(chan int)
 
-	for i := 1; i <= 300000; i++ {
+	for i := range 300000 {
 		wg.Add(1)
 		go square(i, results)
 	}
