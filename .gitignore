@@ -43,3 +43,6 @@ skills/
 
 # lokalna baza znanja (posnetek ucilnice + zbirka nalog) - ostane nevezana na git
 knowledge-base/
+
+# dn5/vremenska-postaja je samostojen git repozitorij (git.mairup.space/mai/vremenska-postaja)
+dn5/vremenska-postaja/
